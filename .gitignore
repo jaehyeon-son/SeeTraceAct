@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Editors and local environment
+.idea/
+.vscode/
+.venv/
+.envrc
+.env
+.python-version
+*.swp
+.DS_Store
+
+# Logs and experiment outputs
+*.log
+*.out
+logs/
+wandb/
+checkpoints/
+evaluation_results/
+
+# Data: the RoboCasa-DC download (see README)
+datasets/
+
+# Third-party repos cloned per the README (see Installation); not tracked here
+/Isaac-GR00T/
+/vjepa2/
+/robocasa/
+/robosuite/
